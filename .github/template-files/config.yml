@@ -39,6 +39,14 @@ conda/infrastructure:
   - src: templates/pull_requests/base.md
     dst: .github/PULL_REQUEST_TEMPLATE.md
 
+  # [optional] dependabot
+  - src: templates/dependabot.yml
+    dst: .github/dependabot.yml
+    with:
+      github_actions: true
+      pre_commit: false
+      docs: false
+
   # [optional] rever release files
   - src: templates/releases/RELEASE.md
     dst: RELEASE.md
